@@ -1,5 +1,5 @@
 import React from 'react';
-import Counter from './features/counter/Counter';
+import Counter from './features/counter/counter';
 import ThemeToggle from './components/themeToggle';
 import { useSelector } from 'react-redux';
 import { selectTheme } from './features/counter/counterSlice';
